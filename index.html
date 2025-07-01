@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfoilo Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Start Header -->
+    <header class="header">
+      <a href="#" class="logo"><span>Mostafa Fathy</span></a>
+
+      <ul class="nav-links">
+        <li>
+          <a href="#home">Home</a>
+        </li>
+
+        <li>
+          <a href="#about">About</a>
+        </li>
+
+
+        <li>
+          <a href="#projects">Projects</a>
+        </li>
+
+        <!-- <li>
+          <a href="#contect">Contect</a>
+        </li> -->
+      </ul>
+
+      <!-- <i class="fa-solid fa-bars" id="menu-icon "></i> -->
+
+      <button class="visit-btn" onClick="redirectTo('https://github.com/mostafafathy2002')">Visit Github</button>
+    </header>
+    <!-- End Header -->
+
+    <!-- Start Container -->
+    <section id="home" class="about">
+      <div class="about-Container">
+        <div class="home-img">
+        <img src="image/file.png" alt />
+      </div>
+        <div class="info-box">
+          <div class="text">
+            <h3>Hi, I'm</h3>
+            <h1>Mostafa Fathy</h1>
+            <span>Frontend Developer</span>
+          </div>
+
+          <div class="btn-group1">
+            <button class="btn1" onclick="downloadCV()" target="_blank">Download CV</button>
+            <button class="btn1" onClick="redirectTo('https://fathymostafa808@gmail.com')">Contant</button>
+            <!-- https://fathymostafa808@gmail.com -->
+          </div>
+
+          <div class="socials">
+            <i  class="fa-brands fa-github" onClick="redirectTo('https://github.com/mostafafathy2002')"></i>
+            <i  class="fa-brands fa-linkedin" onClick="redirectTo('https://www.linkedin.com/in/mostafa-fathy-21a06a370/')"></i>
+            <i  class="fa-brands fa-facebook" onClick="redirectTo('https://www.facebook.com/share/1ASEddkzs7/?mibextid=wwXIfr')"></i>
+            <i  class="fa-brands fa-instagram" onClick="redirectTo('https://www.instagram.com/mostafa_fathy58/profilecard/?igsh=MjFyc3F5djBlOThp')"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End Container -->
+
+    <!-- Start Section About  -->
+    <section class="about" id="about">
+      <div class="about-container">
+          <div class="info-about">
+              <h2 class="section-about ">About Me</h2>
+              <div class="text-card">
+                  <h3 class="h3">My introduction</h3>
+                  <p class="description">I am well-versed in HTML, CSS and javaScript, and other cutting
+                      edge frameworks and libraries,which allows me toimplement
+                      interactive features. Additionally,i have experience working with
+                      content management systems like WordPress.
+                  </p>
+                  <button class="accept" onclick="downloadCV()" target="_blank">Download CV </button>
+              </div>
+
+              <div class="exp">
+                  <h2>Frontend Developer</h2>
+                  <p>HTML</p>
+                  <p>CSS</p>
+                  <p>Bootstrap</p>
+                  <p>Javascript</p>
+                  <p>React</p>
+              </div>
+              
+          </div>
+      </div>
+   </section>
+  <!-- End Section About  -->
+
+   <!-- Start Section Projects -->
+
+   <section id="projects" class="projects">
+      <h2 class="section-title">Recent Projects</h2>
+
+      <div class="project-grid">
+        <div class="project-card">
+          <img src="pic-projects/Restaurent.jpg" alt="" />
+          <h3>Restaurant Website</h3>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deleniti,
+            ullam.
+          </p>
+          <div class="btn-group">
+            <div class="btn" onclick="redirectTo('https:/mostafafathy2002.github.io/Restaurant/')">GitHub</div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="pic-projects/Gym.jpg" alt="" />
+          <h3>Gym Website</h3>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deleniti,
+            ullam.
+          </p>
+          <div class="btn-group">
+            <div class="btn" onclick="redirectTo('https:/mostafafathy2002.github.io/Gym/')">GitHub</div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="pic-projects/Coffe-app.jpg" alt="" />
+          <h3>Coffee website</h3>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deleniti,
+            ullam.
+          </p>
+          <div class="btn-group">
+            <div class="btn" onclick="redirectTo('https:/mostafafathy2002.github.io/coffee-app-first-page/')">GitHub</div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="pic-projects/Vue-lamp.jpg" alt="" />
+          <h3>Vue Lamp</h3>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deleniti,
+            ullam.
+          </p>
+          <div class="btn-group">
+            <div class="btn" onclick="redirectTo('https:/mostafafathy2002.github.io/Header-design/')">GitHub</div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="pic-projects/Iphone.jpg" alt="" />
+          <h3>Iphone</h3>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deleniti,
+            ullam.
+          </p>
+          <div class="btn-group">
+            <div class="btn" onclick="redirectTo('https:/mostafafathy2002.github.io/iphone/')">GitHub</div>
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="pic-projects/Solar-system.jpg" alt="" />
+          <h3>Solar System</h3>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deleniti,
+            ullam.
+          </p>
+          <div class="btn-group">
+            <div class="btn" onclick="redirectTo('https:/mostafafathy2002.github.io/Space/')">GitHub</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End Section Projects -->
+
+    <!-- Start Section Contact -->
+    <!-- <section class="contact" id="contect">
+      <div class="form-container">
+      <form class="form" >
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="text" id="email" name="email" required="">
+        </div>
+        <div class="form-group">
+          <label for="number">Phone</label>
+          <input type="text" id="email" name="email" required="">
+        </div>
+        <div class="form-group">
+          <label for="textarea">How Can Help You ?</label>
+          <textarea name="textarea" id="textarea" rows="10" cols="50" required="">          </textarea>
+        </div>
+        <button class="form-submit-btn" type="submit">Submit</button>
+      </form>
+
+    </div>
+    </section> -->
+    <!-- End Section Contact -->
+
+    <!-- Start Footer -->
+    <footer>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <!-- <li><a href="#contact">Contact</a></li> -->
+      </ul>
+
+      <p class="copyright">
+        All Right Reserved |
+        <a class="a" href="https://github.com/mostafafathy2002"
+          >Mostafa Fathy</a
+        >
+      </p>
+    </footer>
+    <!-- End Footer -->
+
+    <div class="bg-animation z-0">
+      <div id="stars"></div>
+      <div id="stars2"></div>
+      <div id="stars3"></div>
+      <div id="stars4"></div>
+    </div>
+
+    <span class="up"
+      ><img
+        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAMZJREFUSEvtk8ENgzAQBPdSCemElBH5k3RCJ+SDKCOtUEkc+WQnyMqxhxCfCJ7Ymjl2D8HOj+zMxyGgCa+KKI5oElGumCg5X3ALFB7RI6LBCRevxCWYwds82OSVUEEFL9GkqFySRUENl4CzvnvhCWgfVGIKTHhp1ymxBQNuAPo05WfyWcnq+UruEvD4tVnLEQ3oJKCzSs6S1oLrSrN9/q+Sy9eu2SR3yXWUlWRbyVZPWbKtZLYE7JxuEQOw80PAEuJ/MiWQC28ov3cZaZ9mmQAAAABJRU5ErkJggg=="
+    /></span>
+
+    <script src="script.js"></script>
+  </body>
+</html>
